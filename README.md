@@ -107,7 +107,7 @@ So for now, I'm doing the obvious thing:
 
 ### Find me elsewhere
 
-[LinkedIn](www.linkedin.com/in/kavyapandya19) · [Email](mailto:kavyapandya.1931@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/kavyapandya19) · [Email](mailto:kavyapandya.1931@gmail.com)
 
 ---
 
